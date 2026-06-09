@@ -8,8 +8,6 @@
 
 #if defined(CORE_LIBRARY)
 #define CFG_EXPORT Q_DECL_EXPORT
-#elif defined(GUI_LIBRARY)
-#define CFG_EXPORT Q_DECL_EXPORT
 #else
 #define CFG_EXPORT
 #endif
